@@ -10,9 +10,16 @@ A standalone Arabic-first marketing workspace, isolated from the WASLA STUDIO ap
 - Short-form video storyboard builder.
 - Weekly content-plan starter.
 - Responsive RTL interface.
+- Dedicated Appwrite Cloud project configured for Numo.
+- Email/password account creation, login, current-session check, and logout UI using the official Appwrite Web SDK.
 
-## Important current limitations
-This MVP does **not** yet call a live AI provider, search the web for leads, generate final image/video files, connect social accounts, or publish/schedule posts. Those require backend credentials, provider integrations, and OAuth permissions. The UI labels these boundaries explicitly; no fake AI or publishing success is reported.
+## Current integration status
+Appwrite Auth is wired in the browser client. Prospect records are still stored in localStorage; no cloud database has been created or connected yet. Existing local records have not been migrated, overwritten, or deleted. The next stage is to provision TablesDB and verify workspace isolation and row permissions before enabling cloud sync.
+
+The MVP does **not** yet call a live AI provider, search the web for leads, generate final image/video files, connect social accounts, or publish/schedule posts. Those require backend credentials, provider integrations, and OAuth permissions. The UI labels these boundaries explicitly; no fake AI or publishing success is reported.
+
+## Dedicated Appwrite project
+See [APPWRITE_SETUP.md](APPWRITE_SETUP.md) for the project ID, Frankfurt endpoint, platform registration notes, security model, and remaining setup.
 
 ## Deploy as a separate Cloudflare Pages project
 Create a **new** Cloudflare Pages project (do not change the existing WASLA project):
@@ -24,11 +31,7 @@ Create a **new** Cloudflare Pages project (do not change the existing WASLA proj
 
 This deploys only this standalone folder. It does not change the WASLA Pages project or its production branch.
 
-## Next implementation stages
-1. Provision a dedicated Appwrite Cloud project on the Free plan; see `APPWRITE_SETUP.md` for the isolated setup and secure data model.
-2. Configure Appwrite Auth, one TablesDB database, private asset storage, and workspace-level permissions.
-3. Add authenticated server-side AI endpoints; store provider secrets only in server-side Function variables.
-4. Connect text/image generation, then a video generation/rendering provider; use separate media storage for larger video files.
-5. Add official social-platform OAuth integrations, approval workflow, and compliant scheduling/publishing.
+## Windows application
+The Appwrite Console has a Windows platform registration. A native Flutter Windows client has not been created yet. Before building it, align its package name with the registered Appwrite Windows identifier. The web MVP and Windows app will use the same dedicated Numo Appwrite project and user accounts.
 
-No production credentials or customer data are included in this repository.
+No production AI/social credentials or customer data are included in this repository.
