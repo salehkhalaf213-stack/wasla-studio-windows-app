@@ -6,10 +6,31 @@
 <style>
 :root{--bg:#0b1220;--panel:#111c2e;--panel2:#17243a;--line:#26364d;--text:#edf3fb;--muted:#9aabc2;--mint:#58e0bd;--blue:#8bb8ff;--gold:#f5c879}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 15% 0%,#17304a 0,transparent 32%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer}.shell{display:grid;grid-template-columns:250px 1fr;min-height:100vh}.side{background:#0d1727;border-left:1px solid var(--line);padding:26px 18px;position:sticky;top:0;height:100vh}.brand{display:flex;align-items:center;gap:12px;font-size:21px;font-weight:bold;margin-bottom:32px}.mark{width:40px;height:40px;border-radius:14px;background:linear-gradient(135deg,var(--mint),#5b9dff);display:grid;place-items:center;color:#071322;font-weight:900}.sub{font-size:11px;color:var(--muted);margin-top:3px}.navlabel{color:#70839e;font-size:11px;margin:24px 10px 10px}.nav button{width:100%;text-align:right;border:0;background:transparent;color:#aebdd1;padding:13px 12px;border-radius:12px;margin:3px 0}.nav button.active,.nav button:hover{background:#1a2b42;color:white}.nav .ico{display:inline-block;width:27px;color:var(--mint)}.sidefoot{position:absolute;bottom:22px;color:#71839b;font-size:11px;line-height:1.8}.main{padding:28px 34px;max-width:1500px;width:100%;margin:auto}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:26px;gap:12px}.eyebrow{color:var(--mint);font-size:12px}.top h1{font-size:27px;margin:7px 0}.avatar{border:1px solid var(--line);background:var(--panel);padding:10px 14px;border-radius:30px;color:var(--muted)}.view{display:none}.view.active{display:block}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.card{background:linear-gradient(145deg,#142238,#101a2b);border:1px solid var(--line);border-radius:17px;padding:19px}.stat{font-size:28px;font-weight:bold;margin:12px 0 5px}.muted{color:var(--muted);font-size:13px}.staticon{color:var(--mint);font-size:20px}.sectionhead{display:flex;justify-content:space-between;align-items:center;margin:26px 0 13px;gap:12px}.sectionhead h2{font-size:18px;margin:0}.btn{border:0;border-radius:11px;padding:11px 16px;background:var(--mint);color:#071720;font-weight:bold}.btn.secondary{background:#21334b;color:#dce8f7;border:1px solid #344a66}.btn.small{padding:8px 11px;font-size:12px}.cols{display:grid;grid-template-columns:1.1fr .9fr;gap:15px}.list{display:grid;gap:10px}.lead{display:flex;justify-content:space-between;align-items:center;padding:13px;background:#101d30;border:1px solid var(--line);border-radius:12px;gap:12px}.pill{font-size:11px;color:var(--mint);background:#163a3a;padding:5px 9px;border-radius:20px;white-space:nowrap}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:grid;gap:7px;margin-bottom:13px}.field label{font-size:12px;color:var(--muted)}input,textarea,select{width:100%;border:1px solid #30445f;background:#0c1727;color:var(--text);border-radius:10px;padding:12px;outline:none}textarea{min-height:120px;resize:vertical}.field.full{grid-column:1/-1}.output{white-space:pre-wrap;line-height:1.9;background:#0a1422;border:1px dashed #3a5574;padding:16px;border-radius:12px;min-height:120px;color:#dce8f7}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}.tab{background:#14243a;color:#b9c8da;border:1px solid var(--line);border-radius:9px;padding:9px 13px}.tab.active{background:#1d3a47;color:var(--mint);border-color:#39756b}.preview{border:1px solid var(--line);background:linear-gradient(145deg,#172b44,#0d1728);border-radius:16px;min-height:220px;display:grid;place-items:center;text-align:center;padding:25px}.preview strong{font-size:25px;display:block;margin:12px}.preview .mock{width:76px;height:76px;border-radius:25px;background:linear-gradient(135deg,var(--gold),#ed896f);display:grid;place-items:center;font-size:34px;margin:auto}.notice{padding:12px 14px;border-radius:11px;background:#2b261b;border:1px solid #5b4a2c;color:#e9d4a9;font-size:12px;line-height:1.8;margin-bottom:16px}.empty{padding:25px;text-align:center;color:var(--muted)}.footnote{color:#7f91a9;font-size:11px;margin-top:18px}
-@media(max-width:950px){.shell{grid-template-columns:1fr}.side{height:auto;position:relative;padding:14px}.brand{margin:0}.nav{display:flex;overflow:auto;margin-top:14px}.navlabel,.sidefoot{display:none}.nav button{white-space:nowrap;width:auto}.main{padding:22px 16px}.grid{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr}}
+.auth-actions{display:flex;align-items:center;gap:8px}.auth-modal{display:none;position:fixed;inset:0;z-index:50;background:#050b14d9;place-items:center;padding:18px}.auth-modal.open{display:grid}.auth-box{width:min(100%,440px);background:#111c2e;border:1px solid #344a66;border-radius:18px;padding:22px;box-shadow:0 24px 80px #0008}.auth-box h2{margin:0 0 8px}.auth-box .field{margin-top:14px}.auth-message{min-height:22px;color:var(--gold);font-size:12px;line-height:1.7}.auth-mode{display:flex;gap:8px;margin:14px 0}.auth-mode button{flex:1}.auth-note{font-size:11px;color:var(--muted);line-height:1.8;margin-top:12px}.@media(max-width:950px){.shell{grid-template-columns:1fr}.side{height:auto;position:relative;padding:14px}.brand{margin:0}.nav{display:flex;overflow:auto;margin-top:14px}.navlabel,.sidefoot{display:none}.nav button{white-space:nowrap;width:auto}.main{padding:22px 16px}.grid{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr}}
 @media(max-width:560px){.grid,.formgrid{grid-template-columns:1fr}.top h1{font-size:22px}.top{align-items:flex-start}.avatar{font-size:11px}}
 </style></head>
-<body><div class="shell">
+<body>
+<div class="auth-modal" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+  <div class="auth-box">
+    <div class="eyebrow">NUMO · APPWRITE AUTH</div>
+    <h2 id="authTitle">الدخول إلى نُمُو</h2>
+    <p class="muted">استخدم بريدك الإلكتروني وكلمة المرور. الحسابات تُدار عبر Appwrite.</p>
+    <div class="auth-mode">
+      <button class="tab active" id="authLoginTab" type="button">تسجيل الدخول</button>
+      <button class="tab" id="authRegisterTab" type="button">إنشاء حساب</button>
+    </div>
+    <form id="authForm">
+      <div class="field" id="authNameField" style="display:none"><label for="authName">الاسم</label><input id="authName" autocomplete="name" maxlength="100"></div>
+      <div class="field"><label for="authEmail">البريد الإلكتروني</label><input id="authEmail" type="email" autocomplete="email" required></div>
+      <div class="field"><label for="authPassword">كلمة المرور</label><input id="authPassword" type="password" autocomplete="current-password" minlength="8" required></div>
+      <div class="auth-message" id="authMessage" role="status"></div>
+      <button class="btn" id="authSubmitBtn" type="submit" style="width:100%">تسجيل الدخول</button>
+      <button class="btn secondary" id="authCloseBtn" type="button" style="width:100%;margin-top:8px">إغلاق</button>
+    </form>
+    <div class="auth-note">هذه المرحلة تفعّل الحساب والجلسة فقط. العملاء الحاليون ما زالوا محفوظين محليًا، ولن ننقلهم أو نزامنهم قبل إعداد قاعدة البيانات والصلاحيات واختبارها.</div>
+  </div>
+</div>
+<div class="shell">
 <aside class="side"><div class="brand"><div class="mark">ن</div><div>نُمُو <div class="sub">AI MARKETING STUDIO</div></div></div>
 <div class="navlabel">مساحة العمل</div><nav class="nav">
 <button class="active" data-view="home"><span class="ico">⌂</span>الرئيسية</button>
@@ -19,7 +40,7 @@
 <button data-view="videos"><span class="ico">▷</span>استوديو الفيديو</button>
 <button data-view="calendar"><span class="ico">▦</span>خطة المحتوى</button>
 </nav><div class="sidefoot">إصدار أولي مستقل<br>بيانات تجريبية محفوظة محليًا</div></aside>
-<main class="main"><header class="top"><div><div class="eyebrow">منصة واحدة لتنمية أعمالك</div><h1 id="pageTitle">لوحة التحكم</h1><div class="muted">اكتشف فرصًا جديدة، واصنع محتوى يلفت الانتباه.</div></div><div class="avatar">✦ مساحة تجريبية</div></header>
+<main class="main"><header class="top"><div><div class="eyebrow">منصة واحدة لتنمية أعمالك</div><h1 id="pageTitle">لوحة التحكم</h1><div class="muted">اكتشف فرصًا جديدة، واصنع محتوى يلفت الانتباه.</div></div><div class="auth-actions"><span class="avatar" id="authStatus">✦ وضع محلي</span><button class="btn secondary small" id="authOpenBtn" type="button">تسجيل الدخول</button><button class="btn secondary small" id="authLogoutBtn" type="button" style="display:none">خروج</button></div></header>
 <section class="view active" id="home">
 <div class="grid">
 <div class="card"><div class="staticon">◎</div><div class="stat" id="leadCount">0</div><div class="muted">عميل محتمل</div></div>
@@ -70,7 +91,75 @@
 <div class="lead"><div><b>الخميس</b><div class="muted">فيديو دعوة لاتخاذ إجراء</div></div><span class="pill">Reel</span></div></div></div></section>
 <div class="footnote">نُمُو — منصة مستقلة للتسويق الذكي. لا يوجد اتصال فعلي بخدمات AI أو حسابات التواصل الاجتماعي في هذه النسخة الأولية.</div>
 </main></div>
+<script src="https://cdn.jsdelivr.net/npm/appwrite@29.0.0"></script>
+<script src="appwrite-config.js"></script>
+<script src="appwrite-client.js"></script>
 <script>
+
+let authMode='login';
+const authModal=document.getElementById('authModal');
+const authMessage=document.getElementById('authMessage');
+function setAuthMode(mode){
+  authMode=mode;
+  document.getElementById('authTitle').textContent=mode==='register'?'إنشاء حساب نُمُو':'الدخول إلى نُمُو';
+  document.getElementById('authNameField').style.display=mode==='register'?'grid':'none';
+  document.getElementById('authPassword').autocomplete=mode==='register'?'new-password':'current-password';
+  document.getElementById('authSubmitBtn').textContent=mode==='register'?'إنشاء الحساب':'تسجيل الدخول';
+  document.getElementById('authLoginTab').classList.toggle('active',mode==='login');
+  document.getElementById('authRegisterTab').classList.toggle('active',mode==='register');
+  authMessage.textContent='';
+}
+function openAuth(){authModal.classList.add('open');authMessage.textContent='';}
+function closeAuth(){authModal.classList.remove('open');}
+function showAuthState(user){
+  const status=document.getElementById('authStatus');
+  const open=document.getElementById('authOpenBtn');
+  const logout=document.getElementById('authLogoutBtn');
+  if(user){status.textContent='✦ '+(user.name||user.email);open.style.display='none';logout.style.display='inline-block';}
+  else{status.textContent='✦ وضع محلي';open.style.display='inline-block';logout.style.display='none';}
+}
+document.getElementById('authOpenBtn').addEventListener('click',openAuth);
+document.getElementById('authCloseBtn').addEventListener('click',closeAuth);
+document.getElementById('authLoginTab').addEventListener('click',()=>setAuthMode('login'));
+document.getElementById('authRegisterTab').addEventListener('click',()=>setAuthMode('register'));
+document.getElementById('authForm').addEventListener('submit',async event=>{
+  event.preventDefault();
+  const submit=document.getElementById('authSubmitBtn');
+  const email=document.getElementById('authEmail').value.trim();
+  const password=document.getElementById('authPassword').value;
+  const name=document.getElementById('authName').value.trim();
+  if(!window.NumoBackend||!window.NumoBackend.configured){authMessage.textContent='تعذر تهيئة الاتصال. تحقق من إعدادات Appwrite.';return;}
+  submit.disabled=true;
+  authMessage.textContent='جارٍ الاتصال بـ Appwrite…';
+  try{
+    let user;
+    if(authMode==='register'){
+      if(!name){authMessage.textContent='أدخل الاسم لإكمال إنشاء الحساب.';return;}
+      user=await window.NumoBackend.register({name,email,password});
+    }else{
+      user=await window.NumoBackend.login({email,password});
+    }
+    showAuthState(user);
+    closeAuth();
+    document.getElementById('authForm').reset();
+    setAuthMode('login');
+  }catch(error){
+    authMessage.textContent=error&&error.message?error.message:'حدث خطأ أثناء الاتصال. حاول مرة أخرى.';
+  }finally{submit.disabled=false;}
+});
+document.getElementById('authLogoutBtn').addEventListener('click',async()=>{
+  try{await window.NumoBackend.logout();showAuthState(null);}
+  catch(error){alert(error&&error.message?error.message:'تعذر تسجيل الخروج.');}
+});
+(async function initAppwriteAuth(){
+  if(!window.NumoBackend||!window.NumoBackend.configured){
+    document.getElementById('authStatus').textContent='✦ إعداد الاتصال مطلوب';
+    return;
+  }
+  try{showAuthState(await window.NumoBackend.currentUser());}
+  catch(error){document.getElementById('authStatus').textContent='✦ تعذر التحقق من الجلسة';console.error('[Numo] Auth check failed',error);}
+})();
+
 const titles={home:"لوحة التحكم",leads:"العملاء المحتملون",writer:"كاتب الذكاء الاصطناعي",posters:"استوديو البوسترات",videos:"استوديو الفيديو",calendar:"خطة المحتوى"};
 function show(id){document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===id));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.view===id));document.getElementById('pageTitle').textContent=titles[id];}
 document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>show(b.dataset.view)));
