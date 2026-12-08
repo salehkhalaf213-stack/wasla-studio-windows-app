@@ -25,10 +25,10 @@ Create a **new** Cloudflare Pages project (do not change the existing WASLA proj
 This deploys only this standalone folder. It does not change the WASLA Pages project or its production branch.
 
 ## Next implementation stages
-1. Provision a dedicated Supabase project/database with authentication, tenant isolation, RLS, and storage.
-2. Add authenticated server-side AI endpoints; store provider secrets only in server-side secrets.
-3. Connect text generation and image generation; save generated assets to private storage.
-4. Integrate a video generation/rendering provider and export MP4 assets.
+1. Provision a dedicated Appwrite Cloud project on the Free plan; see `APPWRITE_SETUP.md` for the isolated setup and secure data model.
+2. Configure Appwrite Auth, one TablesDB database, private asset storage, and workspace-level permissions.
+3. Add authenticated server-side AI endpoints; store provider secrets only in server-side Function variables.
+4. Connect text/image generation, then a video generation/rendering provider; use separate media storage for larger video files.
 5. Add official social-platform OAuth integrations, approval workflow, and compliant scheduling/publishing.
 
 No production credentials or customer data are included in this repository.
